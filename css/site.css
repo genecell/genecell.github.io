@@ -286,7 +286,7 @@ summary:focus-visible {
 /* Editorial Bio Statement */
 
 .hero-bio {
-  max-width: 780px;
+  width: 100%;
 }
 
 .bio-lead {
@@ -771,7 +771,6 @@ summary:focus-visible {
   color: var(--ink-secondary);
   margin: 0 0 18px;
   line-height: 1.62;
-  max-width: 72ch;
 }
 
 .module-pills {
