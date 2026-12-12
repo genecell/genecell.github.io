@@ -1,905 +1,1187 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="en">
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="theme" content="hugo-academic">
-  <meta name="generator" content="Hugo 0.30.2" />
+  <title>Min Dai, Ph.D. | Senior Computational Scientist, Broad Institute</title>
   <meta name="author" content="Min Dai">
-  <meta name="description" content="Ph.D. in Bioinformatics">
-
-    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/styles/github-gist.min.css">
-
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
-  <link rel="stylesheet" href="/css/font-awesome.min.css">
-  <link rel="stylesheet" href="/css/academicons.min.css">
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:400,700|Merriweather|Roboto+Mono">
-  <link rel="stylesheet" href="/css/hugo-academic.css">
-
-  <link rel="stylesheet" href="/css/main.css">
-
-  <link rel="alternate" href="https://genecell.github.io/index.xml" type="application/rss+xml" title="Min Dai">
-  <link rel="feed" href="https://genecell.github.io/index.xml" type="application/rss+xml" title="Min Dai">
-
-  <link rel="icon" type="image/png" href="/img/icon.png">
-  <link rel="apple-touch-icon" type="image/png" href="/img/apple-touch-icon.png">
-
+  <meta name="description" content="Min Dai, Ph.D., Senior Computational Scientist at the Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard (Fishell Lab). Developing single-cell and spatial omics algorithms (PIASO, COSG, LARIS) and studying cortical interneuron development.">
   <link rel="canonical" href="https://genecell.github.io/">
 
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Min Dai, Ph.D. | Computational Neurobiology &amp; Single-Cell Omics">
+  <meta property="og:description" content="Senior Computational Scientist at the Broad Institute of MIT and Harvard (Fishell Lab). Creator of PIASO, COSG, and LARIS; co-first author in Nature (2026) and Neuron (2025).">
+  <meta property="og:url" content="https://genecell.github.io/">
+  <meta property="og:image" content="https://genecell.github.io/img/portrait2.jpeg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Min Dai, Ph.D. | Senior Computational Scientist">
+  <meta name="twitter:description" content="Single-cell &amp; spatial omics methods (PIASO, COSG, LARIS) and cortical interneuron development at Broad Institute / HMS.">
 
-  <title>Min Dai</title>
+  <link rel="icon" type="image/png" href="/img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Min Dai",
+    "honorificSuffix": "Ph.D.",
+    "jobTitle": "Senior Computational Scientist",
+    "url": "https://genecell.github.io/",
+    "image": "https://genecell.github.io/img/portrait2.jpeg",
+    "email": "mailto:dai@broadinstitute.org",
+    "identifier": "https://orcid.org/0000-0001-7584-5014",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Broad Institute of MIT and Harvard",
+      "department": "Stanley Center for Psychiatric Research",
+      "url": "https://www.broadinstitute.org/"
+    },
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "Broad Institute of MIT and Harvard"
+      },
+      {
+        "@type": "Organization",
+        "name": "Harvard Medical School",
+        "department": "Department of Neurobiology"
+      }
+    ],
+    "alumniOf": [
+      {
+        "@type": "Organization",
+        "name": "Institute of Genetics and Developmental Biology, Chinese Academy of Sciences"
+      },
+      {
+        "@type": "Organization",
+        "name": "Zhejiang University"
+      }
+    ],
+    "knowsAbout": [
+      "Developmental Neurobiology",
+      "Cortical Interneuron Development",
+      "Single-Cell Multi-Omics",
+      "Spatial Transcriptomics",
+      "Cell-Cell Signaling",
+      "Enhancer-AAV Tools",
+      "Gene Regulatory Networks",
+      "Representation Learning"
+    ],
+    "sameAs": [
+      "https://orcid.org/0000-0001-7584-5014",
+      "https://scholar.google.com/citations?user=HtlDMqUAAAAJ",
+      "https://github.com/genecell",
+      "https://www.linkedin.com/in/min-dai-40b198bb/",
+      "https://www.researchgate.net/profile/Min_Dai22",
+      "https://twitter.com/artofbiology",
+      "https://bsky.app/profile/artofbiology.bsky.social",
+      "https://medium.com/@daimin0514"
+    ]
+  }
+  </script>
 </head>
-<body id="top" data-spy="scroll" data-target="#navbar-main" data-offset="71">
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<nav class="navbar navbar-default navbar-fixed-top" id="navbar-main">
-  <div class="container">
-
-
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
-              data-target=".navbar-collapse" aria-expanded="false">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">Min Dai</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
       </button>
-      <a class="navbar-brand" href="/">Min Dai</a>
-    </div>
-
-
-    <div class="collapse navbar-collapse">
-
-
-      <ul class="nav navbar-nav navbar-right">
-
-
-
-
-        <li class="nav-item">
-          <a href="/#about" data-target="#about">
-
-            <span>Home</span>
-          </a>
-        </li>
-
-        <!-- <li class="nav-item">
-          <a href="/#Announcements" data-target="#Announcements">
-
-            <span>Announcements</span>
-          </a>
-        </li> -->
-
-        <li class="nav-item">
-          <a href="/#publications" data-target="#publications">
-            
-            <span>Publications</span>
-          </a>
-        </li> 
-
-<!--         <li class="nav-item">
-          <a href="/#posts" data-target="#posts">
-
-            <span>Posts</span>
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a href="/#projects" data-target="#projects">
-
-            <span>Projects</span>
-          </a>
-        </li> -->
-
-        <li class="nav-item">
-          <a href="/#talks" data-target="#talks">
-
-            <span>Talks</span>
-          </a>
-        </li>
-
-        <!-- <li class="nav-item">
-          <a href="/#awards" data-target="#awards">
-
-            <span>Awards</span>
-          </a>
-        </li> -->
-
-        <li class="nav-item">
-          <a href="/#contact" data-target="#contact">
-
-            <span>Contact</span>
-          </a>
-        </li>
-
-
-
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#talks">Talks</a></li>
+        <li><a href="#recognition">Recognition</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
-
     </div>
-  </div>
-</nav>
+  </header>
 
+  <main id="main">
+    <!-- ── Hero & Bio ───────────────────────────────────────────────────── -->
+    <section id="about" class="hero-section">
+      <div class="container">
+        <div class="hero-top">
+          <div class="portrait-frame">
+            <img src="/img/portrait2.jpeg" alt="Portrait of Min Dai" width="328" height="328">
+          </div>
+          <div class="hero-identity">
+            <h1 class="profile-name">Min Dai, Ph.D.</h1>
+            <p class="profile-role">Senior Computational Scientist</p>
+            <p class="profile-affil">
+              <a href="https://www.broadinstitute.org/stanley-center-psychiatric-research" target="_blank" rel="noopener">Stanley Center for Psychiatric Research</a> &middot;
+              <a href="https://www.broadinstitute.org/" target="_blank" rel="noopener">Broad Institute of MIT and Harvard</a><br>
+              <a href="https://fishelllab.hms.harvard.edu/" target="_blank" rel="noopener">Fishell Lab</a> &middot;
+              <a href="https://neuro.hms.harvard.edu/" target="_blank" rel="noopener">Harvard Medical School</a>
+            </p>
 
-
-<span id="homepage" style="display: none"></span>
-
-
-
-
-
-  <section id="about" class="home-section">
-    <div class="container">
-
-
-
-
-<div class="row" itemprop="author" itemscope itemtype="http://schema.org/Person">
-  <div class="col-xs-12 col-md-4">
-    <div id="profile">
-
-
-      <div class="portrait" itemprop="image"
-           style="background-image: url('/img/portrait2.jpeg');">
-      </div>
-
-
-      <div class="portrait-title">
-        <h2 itemprop="name">Min Dai</h2>
-        <h3 itemprop="jobTitle">Ph.D. in Bioinformatics</h3>
-
-        <h3 itemprop="worksFor">
-
-          Broad Institute of MIT and Harvard
-
-        </h3>
-
-      </div>
-
-      <ul class="social-icon" aria-hidden="true">
-
-        
-        <li>
-          <a href="https://twitter.com/artofbiology" target="_blank">
-            <i class="fa fa-twitter big-icon"></i>
-          </a>
-        </li>
-
-
-         <li>
-          <a href="//github.com/genecell" target="_blank">
-            <i class="fa fa-github big-icon"></i>
-          </a>
-        </li>
-
-
-
-
-        
-        <li>
-          <a href="https://www.linkedin.com/in/min-dai-40b198bb/" target="_blank">
-            <i class="fa fa-linkedin big-icon"></i>
-          </a>
-        </li>
-    
-
-
-    <li>
-          <a href="https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works" target="_blank">
-            <i class="ai ai-google-scholar big-icon"></i>
-          </a>
-        </li> 
-
-
-        <li>
-          <a href="https://www.researchgate.net/profile/Min_Dai22" target="_blank">
-            <i class="ai ai-researchgate big-icon"></i>
-          </a>
-        </li>
-
-        <li>
-          <a href="https://orcid.org/0000-0001-7584-5014" target="_blank">
-            <i class="ai ai-orcid big-icon"></i>
-          </a>
-        </li>
-
-
-        <li>
-          <a href="https://medium.com/@daimin0514" target="_blank">
-<!--             <i class="bi bi-medium"></i> -->
-            <i class="fab fa-medium big-icon"></i>
-          </a>
-        </li>
-
-            <li>
-          <a href="mailto:dai@broadinstitute.org" target="_blank">
-            <i class="fa fa-envelope big-icon"></i>
-          </a>
-        </li>
-
-
-      </ul>
-
-    </div>
-  </div>
-  <div class="col-xs-12 col-md-8" itemprop="description">
-
-
-
-<h1 id="about-me">Bio</h1>
-
-<p>I am a senior computational scientist in <a href="https://fishelllab.hms.harvard.edu/"  target="_blank">Prof. Gordon Fishell's lab</a> at <a href="https://neuro.hms.harvard.edu/"  target="_blank">Harvard Medical School</a> and <a href="https://www.broadinstitute.org/"  target="_blank">the Broad Institute of MIT and Harvard</a>. I develop computational methods and tools, including <a href="https://piaso.org" target="_blank">PIASO</a>, to analyze single-cell and spatial omics data. Previously, I finished my Ph.D. in Bioinformatics and B.S. in Bioinformatics in <a href="http://english.genetics.cas.cn"  target="_blank">Institute of Genetics and Developmental Biology</a>, <a href="http://english.cas.cn"  target="_blank">Chinese Academy of Sciences</a> and <a href="http://www.zju.edu.cn/english/"  target="_blank">Zhejiang University</a>, respectively.</p>
-
-
-<p>My research focuses on unraveling the molecular mechanisms regulating cortical interneuron development and diversity. By integrating single-cell multi-omics, spatial transcriptomics, and machine learning approaches, I study how pyramidal neurons instruct interneuron identity and survival, and how cell-type-specific enhancer-AAV tools can be used to target distinct neuronal subtypes. I am particularly interested in deciphering the gene regulatory networks underlying interneuron subtype specification - how transcription factors, chromatin accessibility, and intercellular signaling converge to generate neuronal diversity. I am also fascinated by representation learning and how cell states are synergistically regulated by both endogenous and exogenous signals. </p>
-
-
-
-
-    <div class="row">
-
-
-      <div class="col-sm-6">
-        <h3>Research Interests</h3>
-        <ul class="ul-interests">
-
-          <li>Developmental Neurobiology</li>
-          
-          <li>Single Cell &amp; Spatial Omics</li>
-
-          <li>Machine Learning &amp; Deep Learning</li>
-
-          <li>Representation Learning</li>
-
-          <li>Gene Regulatory Network</li>
-
-          <li>Enhancer-AAV Tools</li>
-
-        </ul>
-      </div>
-
-
-
-      <div class="col-sm-6">
-        <h3>Education</h3>
-        <ul class="ul-edu fa-ul">
-
-          <li>
-            <i class="fa-li fa fa-graduation-cap"></i>
-            <div class="description">
-              <p class="course">Ph.D. in Bioinformatics, 2022</p>
-              <p class="institution">Institute of Genetics and Developmental Biology, Chinese Academy of Sciences</p>
+            <div class="social-row">
+              <ul class="social-links" aria-label="Academic and code profiles">
+                <li>
+                  <a href="mailto:dai@broadinstitute.org" title="Email" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/genecell" target="_blank" rel="noopener" title="GitHub (@genecell)" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://orcid.org/0000-0001-7584-5014" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-3.65 5.36a.98.98 0 1 1-.98.98.98.98 0 0 1 .98-.98zM7.6 10.1h1.5v6.95H7.6zm3.3 0h2.85c2.65 0 4.1 1.67 4.1 3.47 0 2-1.58 3.48-4.12 3.48H10.9zm1.5 1.32v4.31h1.22c1.79 0 2.7-.97 2.7-2.16 0-1.26-.88-2.15-2.68-2.15z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.linkedin.com/in/min-dai-40b198bb/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94V21h-4z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://twitter.com/artofbiology" target="_blank" rel="noopener" title="X / Twitter (@artofbiology)" aria-label="X / Twitter">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://bsky.app/profile/artofbiology.bsky.social" target="_blank" rel="noopener" title="Bluesky (@artofbiology.bsky.social)" aria-label="Bluesky">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.2 3.8C7.8 5.8 10.6 9.8 12 12.2c1.4-2.4 4.2-6.4 6.8-8.4 1.9-1.4 4.9-2.5 4.9.9 0 .7-.4 5.7-.6 6.5-.8 2.8-3.7 3.5-6.3 3.1 4.5.8 5.6 3.3 3.2 5.8-4.7 4.8-6.8-1.2-7.3-2.7-.1-.3-.2-.5-.2-.5s-.1.2-.2.5c-.5 1.5-2.6 7.5-7.3 2.7-2.4-2.5-1.3-5 3.2-5.8-2.6.4-5.5-.3-6.3-3.1C1.7 10.4 1.3 5.4 1.3 4.7c0-3.4 3-2.3 4.9-.9z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://www.researchgate.net/profile/Min_Dai22" target="_blank" rel="noopener" title="ResearchGate" aria-label="ResearchGate">
+                    <svg viewBox="2 3 20 19" fill="currentColor"><path d="M19.59 19.35c-1.24.08-2.3-.56-3.28-1.78-.81-1.01-1.56-2.21-2.2-3.42-.38.05-.79.07-1.21.07h-.86v3.78c0 .89.22 1.13 1.07 1.2v.64H8.62v-.64c.85-.07 1.06-.31 1.06-1.2V8.86c0-.89-.21-1.13-1.06-1.2v-.64h4.71c2.44 0 3.87 1.12 3.87 3.18 0 1.65-.97 2.86-2.44 3.37.65 1.12 1.43 2.35 2.27 3.32.77.89 1.46 1.4 2.56 1.67zm-6.75-6.17c1.6 0 2.54-.86 2.54-2.44 0-1.52-.88-2.35-2.46-2.35h-.88v4.79zM5.6 5.2H4.2v1.4h1.4z"/></svg>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://medium.com/@daimin0514" target="_blank" rel="noopener" title="Medium" aria-label="Medium">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
+                  </a>
+                </li>
+              </ul>
+              <span class="social-divider" aria-hidden="true"></span>
+              <a class="profile-orcid" href="https://orcid.org/0000-0001-7584-5014" target="_blank" rel="noopener">ORCID 0000-0001-7584-5014</a>
             </div>
+          </div>
+        </div>
+
+        <div class="hero-bio">
+          <p class="bio-lead">
+            Unraveling how intrinsic gene regulatory programs and extrinsic cellular signaling shape cortical interneuron development and diversity.
+          </p>
+          <p class="bio-body">
+            I am a senior computational scientist in <a href="https://fishelllab.hms.harvard.edu/" target="_blank" rel="noopener">Prof. Gordon Fishell&rsquo;s lab</a> at <a href="https://neuro.hms.harvard.edu/" target="_blank" rel="noopener">Harvard Medical School</a> and the <a href="https://www.broadinstitute.org/" target="_blank" rel="noopener">Broad Institute of MIT and Harvard</a>. I develop computational methods and tools, including <a href="https://piaso.org" target="_blank" rel="noopener">PIASO</a>, to analyze single-cell and spatial omics data. Previously, I finished my Ph.D. in Bioinformatics and B.S. in Bioinformatics in <a href="http://english.genetics.cas.cn/" target="_blank" rel="noopener">Institute of Genetics and Developmental Biology</a>, <a href="http://english.cas.cn/" target="_blank" rel="noopener">Chinese Academy of Sciences</a> and <a href="https://www.zju.edu.cn/english/" target="_blank" rel="noopener">Zhejiang University</a>, respectively.
+          </p>
+          <p class="bio-body">
+            My research focuses on unraveling the molecular mechanisms regulating cortical interneuron development and diversity. By integrating single-cell multi-omics, spatial transcriptomics, and machine learning approaches, I study how pyramidal neurons instruct interneuron identity and survival, and how cell-type-specific enhancer-AAV tools can be used to target distinct neuronal subtypes. I am particularly interested in deciphering the gene regulatory networks underlying interneuron subtype specification - how transcription factors, chromatin accessibility, and intercellular signaling converge to generate neuronal diversity. I am also fascinated by representation learning and how cell states are synergistically regulated by both endogenous and exogenous signals.
+          </p>
+        </div>
+
+        <div class="bio-meta-band">
+          <div>
+            <h2 class="meta-label">Appointments &amp; Education</h2>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-year">2024&ndash;present</span>
+                <div>
+                  <div class="timeline-role">Senior Computational Scientist</div>
+                  <div class="timeline-org">Stanley Center, Broad Institute of MIT and Harvard</div>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">2022&ndash;2024</span>
+                <div>
+                  <div class="timeline-role">Postdoctoral Research Fellow</div>
+                  <div class="timeline-org">Harvard Medical School &amp; Broad Institute</div>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">2016&ndash;2022</span>
+                <div>
+                  <div class="timeline-role">Ph.D. in Bioinformatics</div>
+                  <div class="timeline-org">Institute of Genetics and Developmental Biology, Chinese Academy of Sciences</div>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-year">2012&ndash;2016</span>
+                <div>
+                  <div class="timeline-role">B.S. in Bioinformatics</div>
+                  <div class="timeline-org">College of Life Sciences, Zhejiang University</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="meta-label">Research Focus</h2>
+            <ul class="focus-list">
+              <li>Cortical Interneuron Development</li>
+              <li>Spatial Cell-Cell Signaling</li>
+              <li>Single-Cell Multi-Omics</li>
+              <li>Enhancer-AAV Tools</li>
+              <li>Gene Regulatory Networks</li>
+              <li>Representation Learning</li>
+              <li>High-Performance Bio-Computing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Research Program ─────────────────────────────────────────────── -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2 class="section-title">Research</h2>
+            <p class="section-subtitle">
+              Bridging algorithmic foundations and developmental neurobiology to decode how intrinsic regulatory states and extrinsic tissue cues govern cellular identity.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid" data-reveal>
+          <article class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3 class="pillar-title">Extrinsic &amp; Spatial Signaling in Cortical Development</h3>
+            <p class="pillar-desc">
+              Dissecting how local pyramidal neuron neighborhoods and gene dosage shape cortical interneuron subtype identity, proportional survival, and circuit integration using multi-omics, optimal transport, and spatial transcriptomics.
+            </p>
+            <div class="pillar-refs">Nature (2026) &middot; bioRxiv Satb2 (2026) &middot; LARIS (2025)</div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3 class="pillar-title">Scalable Algorithms for Single-Cell &amp; Spatial Omics</h3>
+            <p class="pillar-desc">
+              Designing mathematically principled, Rust- and Python-accelerated methods for marker gene discovery, single-cell spatial ligand-receptor inference, cross-condition differential states, and integrative representation learning.
+            </p>
+            <div class="pillar-refs">COSG (Brief Bioinform, 2022) &middot; LARIS (2025) &middot; PIASO &middot; Emergene</div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3 class="pillar-title">Cell-Type-Specific Enhancer Discovery &amp; Genetic Access</h3>
+            <p class="pillar-desc">
+              Integrating single-cell chromatin accessibility, transcription factor networks, and cross-species multi-omics to identify cis-regulatory enhancers that enable precise enhancer-AAV targeting of discrete neuronal subtypes.
+            </p>
+            <div class="pillar-refs">Neuron (2025) &middot; Dev Cell (2023) &middot; bioRxiv Mammalia (2026)</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Publications ─────────────────────────────────────────────────── -->
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2 class="section-title">Publications</h2>
+            <p class="section-subtitle">
+              Peer-reviewed articles and preprints spanning computational methods, developmental neurobiology, and multi-institutional collaborations.
+            </p>
+          </div>
+          <div class="section-meta-links">
+            <a class="text-link" href="https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
+            <a class="text-link" href="https://orcid.org/0000-0001-7584-5014" target="_blank" rel="noopener">ORCID</a>
+          </div>
+        </div>
+
+        <div class="pub-controls" data-reveal>
+          <div class="filter-tabs" role="group" aria-label="Filter publications">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All (19)</button>
+            <button class="filter-btn" type="button" data-filter="lead" aria-pressed="false">First &amp; Co-First (7)</button>
+            <button class="filter-btn" type="button" data-filter="peer-reviewed" aria-pressed="false">Peer-Reviewed (12)</button>
+            <button class="filter-btn" type="button" data-filter="preprint" aria-pressed="false">Preprints (7)</button>
+            <button class="filter-btn" type="button" data-filter="methods" aria-pressed="false">Methods &amp; Resources (5)</button>
+          </div>
+          <span class="pub-legend"><code>#</code> co-first author &nbsp;&middot;&nbsp; <code>*</code> corresponding author</span>
+        </div>
+
+        <!-- Tier 1: First & Co-First Author -->
+        <div class="pub-group" data-reveal>
+          <h3 class="group-heading">First &amp; Co-First Author</h3>
+          <ol class="pub-list">
+
+            <li class="pub-item" data-tags="lead peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Nature</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Pyramidal neurons proportionately alter the identity and survival of specific cortical interneuron subtypes</h4>
+                <p class="pub-authors">
+                  Sherry Jingjing Wu#, <strong>Min Dai#</strong>, Shang-Po Yang, Cai McCann, Yanjie Qiu, Vipin Kumar, Giovanni J. Marrero, Jeremiah Tsyporin, Shuhan Huang, David Shin, Jeffrey A. Stogsdill, Daniela J. Di Bella, Qing Xu, Bin Chen, Samouil L. Farhi, Evan Z. Macosko, Fei Chen, Gord Fishell
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Nature</em>, 651, 421&ndash;428</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1038/s41586-025-09996-8" target="_blank" rel="noopener">Paper</a>
+                    <a class="text-link" href="https://doi.org/10.1101/2024.07.20.604399" target="_blank" rel="noopener">Preprint</a>
+                    <a class="text-link" href="https://github.com/genecell/PIASO" target="_blank" rel="noopener">PIASO Code</a>
+                    <a class="text-link" href="https://www.thetransmitter.org/interneurons/as-circuits-wire-up-interneurons-take-cues-from-surrounding-cells/" target="_blank" rel="noopener">The Transmitter</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead preprint">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Cognitive function depends upon Satb2 gene dosage in cortical projection neurons</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    Thomas S. Finn#, Jeremiah Tsyporin#, <strong>Min Dai#</strong>, Sherry Wu, Gabrielle Servito, Xiaokuang Ma, &hellip; Fei Chen, Evan Macosko, Lu Chen, Shenfeng Qiu, Gord Fishell*, Bin Chen*
+                  </span>
+                  <span class="authors-full" hidden>
+                    Thomas S. Finn#, Jeremiah Tsyporin#, <strong>Min Dai#</strong>, Sherry Wu, Gabrielle Servito, Xiaokuang Ma, John Zhang, Esther Park, Charlene Guo, Austin Shubert, Hailey Lizarraga, Ariella A. Stewart, Vipin Kumar, Giovanni Marrero, Yufei Si, Sol Katzman, Alejandro Fillon, Sofia Martin, Jiang Wu, Yuri Zarate, Fei Chen, Evan Macosko, Lu Chen, Shenfeng Qiu, Gord Fishell*, Bin Chen*
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 26 authors">+ all 26 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2026.06.13.731750</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.64898/2026.06.13.731750" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead preprint methods">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2025</span>
+              </div>
+              <div>
+                <h4 class="pub-title">LARIS enables accurate and efficient ligand and receptor interaction analysis in spatial transcriptomics</h4>
+                <p class="pub-authors">
+                  <strong>Min Dai#</strong>, Tivadar T&ouml;r&ouml;k#, Dawei Sun#, Vallari Shende, Grace Wang, Yuesang Lin, Sherry Jingjing Wu, Alyssa Rukshin, Gord Fishell*, Fei Chen*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2025.11.26.690796</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1101/2025.11.26.690796" target="_blank" rel="noopener">Preprint</a>
+                    <a class="text-link" href="https://github.com/genecell/LARIS" target="_blank" rel="noopener">GitHub</a>
+                    <a class="text-link" href="https://genecell.github.io/LARIS/" target="_blank" rel="noopener">Docs</a>
+                    <a class="text-link" href="https://pypi.org/project/laris/" target="_blank" rel="noopener">PyPI</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Neuron</span>
+                <span class="venue-year">2025</span>
+              </div>
+              <div>
+                <h4 class="pub-title">An enhancer-AAV toolbox to target and manipulate distinct interneuron subtypes</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    Elisabetta Furlanis#, <strong>Min Dai#</strong>, Brenda Leyva Garcia#, Thien Tran, Josselyn Vergara, Ana Pereira, &hellip; Kenneth A. Pelkey, Chris J. McBain, Jordane Dimidschstein*, Gord Fishell*, Yating Wang*
+                  </span>
+                  <span class="authors-full" hidden>
+                    Elisabetta Furlanis#, <strong>Min Dai#</strong>, Brenda Leyva Garcia#, Thien Tran, Josselyn Vergara, Ana Pereira, Bram L. Gorissen, Sara Wills, Anna Vlachos, Ariel Hairston, Deepanjali Dwivedi, Sarah Du, Justin McMahon, Shuhan Huang, Annunziato Morabito, Arenski Vazquez, Soyoun Kim, Anthony T. Lee, Edward F. Chang, Taha Razzaq, Ahmed Qazi, Geoffrey Vargish, Xiaoqing Yuan, Adam Caccavano, Steven Hunt, Ramesh Chittajallu, Nadiya McLean, Lauren Hewitt, Emily Paranzino, Haley Rice, Alex C. Cummins, Anya Plotnikova, Arya Mohanty, Anne Claire Tangen, Jung Hoon Shin, Reza Azadi, Mark A.G. Eldridge, Veronica A. Alvarez, Bruno B. Averbeck, Mansour Alyahyay, Tania Reyes Vallejo, Mohammed Soheib, Lucas G. Vattino, Cathryn P. MacGregor, Carolina Piletti Chatain, Emmie Banks, Viktor Janos Olah, Shovan Naskar, Sophie Hill, Sophie Liebergall, Rohan Badiani, Lili Hyde, Ella Hanley, Qing Xu, Kathryn C. Allaway, Ethan M. Goldberg, Matthew J.M. Rowan, Tomasz J. Nowakowski, Soohyun Lee, Emilia Favuzzi, Pascal S. Kaeser, Lucas Sjulson, Renata Batista-Brito, Anne E. Takesian, Leena A. Ibrahim, Asim Iqbal, Kenneth A. Pelkey, Chris J. McBain, Jordane Dimidschstein*, Gord Fishell*, Yating Wang*
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 71 authors">+ all 71 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Neuron</em>, 113(10), 1525&ndash;1547.e15</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1016/j.neuron.2025.05.002" target="_blank" rel="noopener">Paper</a>
+                    <a class="text-link" href="https://doi.org/10.1101/2024.07.17.603924" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Nature Cardiovascular Research</span>
+                <span class="venue-year">2024</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Strategies for arterial graft optimization at the single-cell level</h4>
+                <p class="pub-authors">
+                  Zhan Hu#, <strong>Min Dai#</strong>, Yuan Chang#, Xiumeng Hua, Ningning Zhang, Xiao Chen, Yixuan Sheng, Zhenyu Xu, Hang Zhang, Yu Zhang, Hao Cui, Hao Jia, Xiu-Jie Wang*, Jiangping Song*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Nature Cardiovascular Research</em>, 3, 541&ndash;557</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1038/s44161-024-00464-6" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead peer-reviewed methods">
+              <div class="pub-venue-col">
+                <span class="venue-name">Genomics, Proteomics &amp; Bioinformatics</span>
+                <span class="venue-year">2024</span>
+              </div>
+              <div>
+                <h4 class="pub-title">DRED: A Comprehensive Database of Genes Related to Repeat Expansion Diseases</h4>
+                <p class="pub-authors">
+                  Qingqing Shi#, <strong>Min Dai#</strong>, Yingke Ma, Jun Liu, Xiuying Liu, Xiu-Jie Wang
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Genomics, Proteomics &amp; Bioinformatics</em>, 22(5), qzae068</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1093/gpbjnl/qzae068" target="_blank" rel="noopener">Paper</a>
+                    <a class="text-link" href="http://omicslab.genetics.ac.cn/dred/" target="_blank" rel="noopener">Database</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item" data-tags="lead peer-reviewed methods">
+              <div class="pub-venue-col">
+                <span class="venue-name">Briefings in Bioinformatics</span>
+                <span class="venue-year">2022</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Accurate and fast cell marker gene identification with COSG</h4>
+                <p class="pub-authors">
+                  <strong>Min Dai</strong>, Xiaobing Pei*, Xiu-Jie Wang*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Briefings in Bioinformatics</em>, 23(2), bbab579</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1093/bib/bbab579" target="_blank" rel="noopener">Paper</a>
+                    <a class="text-link" href="https://doi.org/10.1101/2021.06.15.448484" target="_blank" rel="noopener">Preprint</a>
+                    <a class="text-link" href="https://github.com/genecell/COSG" target="_blank" rel="noopener">COSG (Python)</a>
+                    <a class="text-link" href="https://github.com/genecell/COSGR" target="_blank" rel="noopener">COSGR (R)</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+          </ol>
+        </div>
+
+        <!-- Tier 2: Collaborative Publications -->
+        <div class="pub-group" data-reveal>
+          <h3 class="group-heading">Collaborative Publications &amp; Preprints</h3>
+          <ol class="pub-list">
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Nature Genetics</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Spatiotemporal lineage tracing reveals the dynamic spatial architecture of tumor growth and metastasis</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    Matthew G. Jones#, Dawei Sun#, Kyung Hoi (Joseph) Min, &hellip; <strong>Min Dai</strong>, &hellip; Tyler Jacks, Fei Chen*, Jonathan S. Weissman*, Nir Yosef*, Dian Yang*
+                  </span>
+                  <span class="authors-full" hidden>
+                    Matthew G. Jones#, Dawei Sun#, Kyung Hoi (Joseph) Min, William N. Colgan, Haoyu Wang, Tivadar T&ouml;r&ouml;k, Erik C. Cardoso, Luyi Tian, Jackson A. Weir, Victor Z. Chen, Luke W. Koblan, Kathryn E. Yost, Nicolas Mathey-Andrews, Edridge D&rsquo;Souza, Andrew J.C. Russell, Robert R. Stickels, Karol S. Balderrama, William M. Rideout III, <strong>Min Dai</strong>, Giovanni Marrero, Vipin Kumar, Anjali Saqi, Benjamin Herzberg, Benjamin Izar, Howard Y. Chang, Joo-Hyeon Lee, Tyler Jacks, Fei Chen*, Jonathan S. Weissman*, Nir Yosef*, Dian Yang*
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 31 authors">+ all 31 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Nature Genetics</em>, 58, 2398&ndash;2410</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1038/s41588-026-02739-z" target="_blank" rel="noopener">Paper</a>
+                    <a class="text-link" href="https://doi.org/10.1101/2024.10.21.619529" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="preprint">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">The functional diversification of somatosensory neuron repertoires across Mammalia</h4>
+                <p class="pub-authors">
+                  S. Andrew Shuster, Jia Yin Xiao, Bruno Gegenhuber, Shamsuddin A. Bhuiyan, <strong>Min Dai</strong>, Yongting Chen, Michelle M. DeLisle, Preston Sheng, Elizabeth Howell, Michael Brecht, Elena O. Gracheva, Cynthia F. Moss, David L. Paul, Ishmail Abdus-Saboor, Gord Fishell, William Renthal, Michael E. Greenberg, David D. Ginty
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2026.09.19.752904</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.64898/2026.09.19.752904" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="preprint methods">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">CellClick: an interactive platform for adjustable and accurate cell type annotation in single-cell and spatial omics data</h4>
+                <p class="pub-authors">
+                  Lei Shi, <strong>Min Dai</strong>, Yongbo Zhang, Song Wu, Meng Wang, Xiu-Jie Wang
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2026.06.01.727775</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.64898/2026.06.01.727775" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="preprint">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Developmental dysregulation of chandelier cell excitability in a mouse model of Dravet Syndrome</h4>
+                <p class="pub-authors">
+                  Sophie F. Hill, Emiola A. Enakhimion, Elisabetta Furlanis, <strong>Min Dai</strong>, Brenda Leyva Garcia, Sara Willis, Thien Tran, Gordon Fishell, Yating Wang, Ethan M. Goldberg
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2026.02.02.702918</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.64898/2026.02.02.702918" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Journal of Advanced Research</span>
+                <span class="venue-year">2026</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Dynamic heterogeneity towards drug resistance in AML cells is primarily driven by epigenomic mechanism unveiled by multi-omics analysis</h4>
+                <p class="pub-authors">
+                  Yulong Zhang#, Yanfang Lu#, Liyao Mai#, Zebin Wen#, <strong>Min Dai</strong>, Siwen Xu, Xianwei Lin, Yongjian Luo, Yinbin Qiu, Yuting Chen, Zhanying Dong, Caiming Chen, Wei Meng, Xingguang Luo, Guanchuan Lin, Paul K.H. Tam, Xinghua Pan
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Journal of Advanced Research</em>, 80, 487&ndash;501</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1016/j.jare.2025.05.038" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Neuron</span>
+                <span class="venue-year">2025</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Divergent opioid-mediated suppression of inhibition between hippocampus and neocortex across species and development</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    Adam P. Caccavano*, Anna Vlachos, Nadiya McLean, &hellip; Elisabetta Furlanis, <strong>Min Dai</strong>, Brenda Leyva Garcia, Yating Wang, &hellip; Jordane Dimidschstein, Gord Fishell, Kenneth A. Pelkey*, Chris J. McBain*
+                  </span>
+                  <span class="authors-full" hidden>
+                    Adam P. Caccavano*, Anna Vlachos, Nadiya McLean, Sarah Kimmel, June Hoan Kim, Geoffrey Vargish, Vivek Mahadevan, Lauren Hewitt, Anthony M. Rossi, Ilona Spineux, Sherry Jingjing Wu, Elisabetta Furlanis, <strong>Min Dai</strong>, Brenda Leyva Garcia, Yating Wang, Ramesh Chittajallu, Edra London, Xiaoqing Yuan, Steven Hunt, Daniel Abebe, Mark A.G. Eldridge, Alex C. Cummins, Brendan E. Hines, Anya Plotnikova, Arya Mohanty, Bruno B. Averbeck, Kareem A. Zaghloul, Jordane Dimidschstein, Gord Fishell, Kenneth A. Pelkey*, Chris J. McBain*
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 31 authors">+ all 31 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Neuron</em>, 113(11), 1805&ndash;1822.e7</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1016/j.neuron.2025.03.005" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="preprint">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2025</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Discrete interneuron subsets participate in GluN1/GluN3A excitatory glycine receptor (eGlyR)-mediated regulation of hippocampal network activity throughout development and evolution</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    June Hoan Kim, Anna Vlachos, Vivek Mahadevan, &hellip; Elisabetta Furlanis, Yating Wang, <strong>Min Dai</strong>, &hellip; Jordane Dimidschstein, Gord Fishell, Stephen F. Traynelis, Chris J. McBain*, Kenneth A. Pelkey*
+                  </span>
+                  <span class="authors-full" hidden>
+                    June Hoan Kim, Anna Vlachos, Vivek Mahadevan, Adam P. Caccavano, Tue Banke, Oliver C. Crawley, Ana I. Navarro, Xiaoqing Yuan, Daniel Abebe, Steven Hunt, Geoffrey A. Vargish, Ramesh Chittajallu, Mark A.G. Eldridge, Reza Azadi, Alex C. Cummins, Anne-Claire Tangen, Peyton Harmon, Anya Plotnikova, Arya Mohanty, Elisabetta Furlanis, Yating Wang, <strong>Min Dai</strong>, Brenda Leyva Garcia, Ding Liu, Zongjian Zhu, Hongjie Yuan, Samantha L. Summer, Matthew P. Epplin, Dennis C. Liotta, James Pickel, Bruno B. Averbeck, Isabel Perez-Ota&ntilde;o, Jordane Dimidschstein, Gord Fishell, Stephen F. Traynelis, Chris J. McBain*, Kenneth A. Pelkey*
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 37 authors">+ all 37 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2025.09.24.678342</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1101/2025.09.24.678342" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="preprint">
+              <div class="pub-venue-col">
+                <span class="venue-name venue-name--preprint">bioRxiv</span>
+                <span class="venue-year">2025</span>
+              </div>
+              <div>
+                <h4 class="pub-title">A novel and evolutionarily conserved inhibitory circuit selectively regulates dentate gyrus mossy cell function</h4>
+                <p class="pub-authors">
+                  <span class="authors-short">
+                    Geoffrey A. Vargish, Haley Rice, Xiaoqing Yuan, &hellip; Elisabetta Furlanis, Yating Wang, <strong>Min Dai</strong>, &hellip; Jordane Dimidschstein, Gord Fishell, Kenneth A. Pelkey, Chris J. McBain
+                  </span>
+                  <span class="authors-full" hidden>
+                    Geoffrey A. Vargish, Haley Rice, Xiaoqing Yuan, Steven Hunt, Adam P. Caccavano, Brendan E. Hines, Anya Plotnikova, Arya Mohanty, Elisabetta Furlanis, Yating Wang, <strong>Min Dai</strong>, Brenda Leyva Garcia, Alex C. Cummins, Mark A.G. Eldridge, Bruno B. Averbeck, Kareem A. Zaghloul, Jordane Dimidschstein, Gord Fishell, Kenneth A. Pelkey, Chris J. McBain
+                  </span>
+                  <button class="author-expand-btn" type="button" aria-expanded="false" data-label-more="+ all 20 authors">+ all 20 authors</button>
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>bioRxiv</em>, 2025.07.09.663808</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1101/2025.07.09.663808" target="_blank" rel="noopener">Preprint</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">National Science Review</span>
+                <span class="venue-year">2024</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Allelic reprogramming of chromatin states in human early embryos</h4>
+                <p class="pub-authors">
+                  Shenli Yuan#, Lei Gao#, Wenrong Tao#, Jianhong Zhan#, Gang Lu#, Jingye Zhang, Chuanxin Zhang, Lizhi Yi, Zhenbo Liu, Zhenzhen Hou, <strong>Min Dai</strong>, Han Zhao, Zi-Jiang Chen*, Jiang Liu*, Keliang Wu*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>National Science Review</em>, 11(3), nwad328</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1093/nsr/nwad328" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Developmental Cell</span>
+                <span class="venue-year">2023</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Functional heterogeneity of Wnt-responsive and Hedgehog-responsive neural stem cells in the murine adult hippocampus</h4>
+                <p class="pub-authors">
+                  Xing Luo, <strong>Min Dai</strong>, Min Wang, Xiu-Jie Wang, Weixiang Guo
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Developmental Cell</em>, 58(22), 2545&ndash;2562.e6</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1016/j.devcel.2023.07.021" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed">
+              <div class="pub-venue-col">
+                <span class="venue-name">Advanced Science</span>
+                <span class="venue-year">2022</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Pharmacological Perturbation of Mechanical Contractility Enables Robust Transdifferentiation of Human Fibroblasts into Neurons</h4>
+                <p class="pub-authors">
+                  Zheng-Quan He#, Yu-Huan Li#, Gui-Hai Feng#, Xue-Wei Yuan#, Zong-Bao Lu#, <strong>Min Dai</strong>, Yan-Ping Hu, Ying Zhang, Qi Zhou*, Wei Li*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Advanced Science</em>, 9(14), e2104682</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1002/advs.202104682" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="pub-item pub-item--compact" data-tags="peer-reviewed methods">
+              <div class="pub-venue-col">
+                <span class="venue-name">Briefings in Bioinformatics</span>
+                <span class="venue-year">2021</span>
+              </div>
+              <div>
+                <h4 class="pub-title">Sequence repetitiveness quantification and de novo repeat detection by weighted <em>k</em>-mer coverage</h4>
+                <p class="pub-authors">
+                  Cong Feng, <strong>Min Dai</strong>, Yongjing Liu, Ming Chen*
+                </p>
+                <div class="pub-foot">
+                  <p class="pub-citation-detail"><em>Briefings in Bioinformatics</em>, 22(2), bbaa086</p>
+                  <div class="pub-links">
+                    <a class="text-link" href="https://doi.org/10.1093/bib/bbaa086" target="_blank" rel="noopener">Paper</a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Software & Open-Source ───────────────────────────────────────── -->
+    <section id="software" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2 class="section-title">Software &amp; Open-Source</h2>
+            <p class="section-subtitle">
+              An integrated Python and Rust computational biology ecosystem centered on PIASO, alongside platforms and open-source tools for scientific literature and AI-assisted research.
+            </p>
+          </div>
+          <div class="section-meta-links">
+            <a class="text-link" href="https://github.com/genecell" target="_blank" rel="noopener">GitHub @genecell</a>
+          </div>
+        </div>
+
+        <h3 class="group-heading" data-reveal>Single-Cell &amp; Spatial Omics Ecosystem</h3>
+
+        <article class="software-featured" data-reveal>
+          <div class="software-featured-head">
+            <h4 class="software-name">PIASO</h4>
+            <span class="software-tag">Flagship Toolkit &middot; Python + Rust</span>
+          </div>
+          <p class="software-tagline">Precise Integrative Analysis of Single-cell Omics</p>
+          <p class="software-desc">
+            A unified, modular toolkit for scRNA-seq, scATAC-seq, spatial transcriptomics, and multi-omics integration, combining high-throughput normalization, dimensionality reduction, marker discovery, cell-level differential analysis, spatial cell-cell communication, and curated marker databases in one coherent API.
+          </p>
+          <div class="module-pills" aria-label="PIASO modules">
+            <span>INFOG</span>
+            <span>GDR</span>
+            <span>COSG</span>
+            <span>LARIS</span>
+            <span>Emergene</span>
+            <span>SCALAR</span>
+            <span>PIASOmarkerDB</span>
+          </div>
+          <div class="software-footer">
+            <button class="install-cmd" type="button" data-copy="pip install piaso-tools" title="Click to copy">pip install piaso-tools</button>
+            <div class="pub-links">
+              <a class="text-link" href="https://piaso.org" target="_blank" rel="noopener">piaso.org</a>
+              <a class="text-link" href="https://github.com/genecell/PIASO" target="_blank" rel="noopener">GitHub</a>
+              <a class="text-link" href="https://pypi.org/project/piaso-tools/" target="_blank" rel="noopener">PyPI</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="software-grid" data-reveal>
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">COSG / COSGR</h4>
+              <span class="software-tag">Python &middot; R</span>
+            </div>
+            <p class="software-tagline">Cosine similarity-based marker gene identification</p>
+            <p class="software-desc">
+              Accurate, scalable marker discovery processing one million cells in under two minutes across scRNA-seq, scATAC-seq, and spatial transcriptomics.
+            </p>
+            <div class="software-footer">
+              <button class="install-cmd" type="button" data-copy="pip install cosg" title="Click to copy">pip install cosg</button>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/COSG" target="_blank" rel="noopener">Python</a>
+                <a class="text-link" href="https://github.com/genecell/COSGR" target="_blank" rel="noopener">R</a>
+                <a class="text-link" href="https://pypi.org/project/cosg/" target="_blank" rel="noopener">PyPI</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">LARIS</h4>
+              <span class="software-tag">Python &middot; Rust</span>
+            </div>
+            <p class="software-tagline">Ligand &amp; receptor interaction analysis in spatial transcriptomics</p>
+            <p class="software-desc">
+              Single-cell-resolution spatial ligand-receptor inference with Rust-accelerated kernels and a ground-truth simulation benchmark for detecting localized sender-receiver signaling.
+            </p>
+            <div class="software-footer">
+              <button class="install-cmd" type="button" data-copy="pip install laris" title="Click to copy">pip install laris</button>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/LARIS" target="_blank" rel="noopener">GitHub</a>
+                <a class="text-link" href="https://genecell.github.io/LARIS/" target="_blank" rel="noopener">Docs</a>
+                <a class="text-link" href="https://pypi.org/project/laris/" target="_blank" rel="noopener">PyPI</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">Emergene</h4>
+              <span class="software-tag">Python</span>
+            </div>
+            <p class="software-tagline">Individual cell-based differential transcriptomic analysis</p>
+            <p class="software-desc">
+              Identifies which individual cells undergo the strongest transcriptomic shifts across biological conditions, developmental stages, perturbations, and spatial microenvironments.
+            </p>
+            <div class="software-footer">
+              <button class="install-cmd" type="button" data-copy="pip install emergene" title="Click to copy">pip install emergene</button>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/Emergene" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">Cytome</h4>
+              <span class="software-tag">Python &middot; R &middot; SQLite</span>
+            </div>
+            <p class="software-tagline">Single-file container for multi-omic &amp; spatial datasets</p>
+            <p class="software-desc">
+              Portable SQLite-backed format engineered for fast, memory-efficient out-of-core access to large single-cell multi-omics and spatial transcriptomics atlases across Python and R.
+            </p>
+            <div class="software-footer">
+              <button class="install-cmd" type="button" data-copy="pip install cytome" title="Click to copy">pip install cytome</button>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/cytome" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="group-heading group-heading--spaced" data-reveal>Scientific Literature &amp; AI Engineering Tools</h3>
+
+        <div class="software-grid" data-reveal>
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">henhao.ai</h4>
+              <span class="software-tag">Web Platform</span>
+            </div>
+            <p class="software-tagline">Biology preprints, verified digests, ratings &amp; reproducibility</p>
+            <p class="software-desc">
+              A platform to discover, rate, and discuss 360,000+ bioRxiv and medRxiv biology preprints across 26 disciplines, featuring structured full-text digests, RSS feeds, and an open API for researchers and AI agents.
+            </p>
+            <div class="software-footer">
+              <span class="software-meta-note">Live web platform</span>
+              <div class="pub-links">
+                <a class="text-link" href="https://henhao.ai/" target="_blank" rel="noopener">henhao.ai</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">preprint-fulltext</h4>
+              <span class="software-tag">Python &middot; CLI &middot; MCP</span>
+            </div>
+            <p class="software-tagline">Structured full-text retrieval for bioRxiv, medRxiv &amp; arXiv</p>
+            <p class="software-desc">
+              Retrieves full text from bioRxiv, medRxiv, and arXiv preprints as cleanly structured sections via CLI, Python library, and Model Context Protocol (MCP) to ground LLMs, RAG pipelines, and scientific workflows.
+            </p>
+            <div class="software-footer">
+              <span class="software-meta-note">CLI &middot; Python &middot; MCP</span>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/preprint-fulltext" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">stato</h4>
+              <span class="software-tag">Python &middot; AI Agents</span>
+            </div>
+            <p class="software-tagline">Capturing, validating, and transferring AI agent expertise</p>
+            <p class="software-desc">
+              Structured context and skill management for AI coding agents across sessions, teams, and platforms, featuring validation passes, composable snapshots and grafts, cross-agent bridges, and privacy scanning.
+            </p>
+            <div class="software-footer">
+              <button class="install-cmd" type="button" data-copy="pip install stato" title="Click to copy">pip install stato</button>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/stato" target="_blank" rel="noopener">GitHub</a>
+                <a class="text-link" href="https://stato.hiniki.com" target="_blank" rel="noopener">Website</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="software-card">
+            <div class="software-card-head">
+              <h4 class="software-name">PlanDrop</h4>
+              <span class="software-tag">Chrome Extension &middot; SSH</span>
+            </div>
+            <p class="software-tagline">Bridging browser AI workflows with remote coding servers</p>
+            <p class="software-desc">
+              Lightweight Chrome extension connecting browser-based AI tools with remote Claude Code workstation sessions through a plan-review-execute workflow over SSH/SCP with zero cloud intermediary.
+            </p>
+            <div class="software-footer">
+              <span class="software-meta-note">Local-first SSH/SCP bridge</span>
+              <div class="pub-links">
+                <a class="text-link" href="https://github.com/genecell/PlanDrop" target="_blank" rel="noopener">GitHub</a>
+                <a class="text-link" href="https://plandrop.ai" target="_blank" rel="noopener">Website</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Talks & Presentations ────────────────────────────────────────── -->
+    <section id="talks" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2 class="section-title">Talks &amp; Presentations</h2>
+            <p class="section-subtitle">
+              Selected conference and institutional oral and poster presentations.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="group-heading" data-reveal>Oral Presentations</h3>
+        <ol class="talks-list" data-reveal>
+          <li class="talk-row">
+            <span class="talk-date">Nov 2026</span>
+            <div>
+              <h4 class="talk-title">PIASO enables atlas-scale mapping of cellular heterogeneity and cell-type-specific enhancers</h4>
+              <p class="talk-venue">Brain Biology Program Meeting, Broad Institute of MIT and Harvard &middot; Cambridge, MA</p>
+            </div>
+            <span class="talk-badge">Oral</span>
           </li>
 
-
-          <li>
-            <i class="fa-li fa fa-graduation-cap"></i>
-            <div class="description">
-              <p class="course">B.S. in Bioinformatics, 2016</p>
-              <p class="institution">College of Life Sciences, Zhejiang University</p>
+          <li class="talk-row">
+            <span class="talk-date">Sep 2025</span>
+            <div>
+              <h4 class="talk-title">Pyramidal Neurons Proportionately Alter the Identity and Survival of Specific Cortical Interneuron Subtypes</h4>
+              <p class="talk-venue">CSH-Asia Conference on Francis Crick Symposium in Neuroscience: Development, Plasticity and Function of Neural Circuits &middot; Suzhou, China</p>
             </div>
+            <span class="talk-badge">Oral</span>
           </li>
 
-        </ul>
+          <li class="talk-row">
+            <span class="talk-date">Apr 2024</span>
+            <div>
+              <h4 class="talk-title">PIASO: a single-cell omics toolkit for the selection of cell type-specific enhancers</h4>
+              <p class="talk-venue">Friday Seminar Series (Pizza Talks), Department of Neurobiology, Harvard Medical School &middot; Boston, MA</p>
+            </div>
+            <span class="talk-badge">Oral</span>
+          </li>
+
+          <li class="talk-row">
+            <span class="talk-date">Nov 2023</span>
+            <div>
+              <h4 class="talk-title">PIASO: an efficient toolkit using single-cell omics for cell type-specific enhancer identification</h4>
+              <p class="talk-venue">Stanley Center Program Meeting, Broad Institute of MIT and Harvard &middot; Cambridge, MA</p>
+            </div>
+            <span class="talk-badge">Oral</span>
+          </li>
+
+          <li class="talk-row">
+            <span class="talk-date">Nov 2019</span>
+            <div>
+              <h4 class="talk-title">Batch Correction of Single-cell Transcriptomics via SCANE</h4>
+              <p class="talk-venue">NAIST Bio International Student Workshop, Nara Institute of Science and Technology &middot; Nara, Japan</p>
+            </div>
+            <span class="talk-badge">Oral</span>
+          </li>
+
+          <li class="talk-row">
+            <span class="talk-date">Jun 2018</span>
+            <div>
+              <h4 class="talk-title">Cellular Automata, from Simple Rules to Great Complexity</h4>
+              <p class="talk-venue">Future Science Salon, Institute of Genetics and Developmental Biology, CAS &middot; Beijing, China</p>
+            </div>
+            <span class="talk-badge">Oral</span>
+          </li>
+        </ol>
+
+        <h3 class="group-heading group-heading--spaced" data-reveal>Poster Presentations</h3>
+        <ol class="talks-list" data-reveal>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2026</span>
+            <p class="talk-venue"><strong>BRAIN Initiative Conference</strong> &middot; Rockville, MD</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2024</span>
+            <p class="talk-venue"><strong>52nd Annual Meeting of the Society for Neuroscience (SfN)</strong> &middot; Chicago, IL</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2024</span>
+            <p class="talk-venue"><strong>10th Annual BRAIN Initiative Conference</strong> &middot; Rockville, MD</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2024</span>
+            <p class="talk-venue"><strong>CSHL Meeting on Systems Biology: Global Regulation of Gene Expression</strong> &middot; Cold Spring Harbor, NY</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2018</span>
+            <p class="talk-venue"><strong>ISSCR Annual Meeting</strong> &middot; Melbourne, Australia</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+          <li class="talk-row talk-row--compact">
+            <span class="talk-date">2018</span>
+            <p class="talk-venue"><strong>CSH-Asia Conference on Chromatin, Epigenetics &amp; Transcription</strong> &middot; Suzhou, China</p>
+            <span class="talk-badge">Poster</span>
+          </li>
+        </ol>
+
+        <details class="jc-archive" data-reveal>
+          <summary>Archive: Selected Journal Club Slides (IGDB, CAS, 2018&ndash;2021)</summary>
+          <ul class="jc-list">
+            <li class="jc-item">
+              <span class="jc-date">May 2021</span>
+              <span class="jc-title">Fast interpolation-based t-SNE for data visualization</span>
+              <a class="text-link" href="/pdf/Journal_Club_Fast_interpolation-based_t-SNE_for_data_visualization_210520.pdf" target="_blank" rel="noopener">Slides</a>
+            </li>
+            <li class="jc-item">
+              <span class="jc-date">Mar 2021</span>
+              <span class="jc-title">Fasting Reduces Inflammation</span>
+              <a class="text-link" href="/pdf/JournalClub_Fasting_reduces_inflammation_210307.pdf" target="_blank" rel="noopener">Slides</a>
+            </li>
+            <li class="jc-item">
+              <span class="jc-date">Dec 2020</span>
+              <span class="jc-title">Cell type-specific genetic regulation of gene expression across human tissues</span>
+              <a class="text-link" href="/pdf/JournalClub_Min_Dai_201207_gtex_cell_type_deconvolution.pdf" target="_blank" rel="noopener">Slides</a>
+            </li>
+            <li class="jc-item">
+              <span class="jc-date">Sep 2020</span>
+              <span class="jc-title">Changes in regeneration-responsive enhancers shape regenerative capacities in vertebrates</span>
+              <a class="text-link" href="/pdf/JournalClub_200909_regeneration_killifish.pdf" target="_blank" rel="noopener">Slides</a>
+            </li>
+            <li class="jc-item">
+              <span class="jc-date">Dec 2018</span>
+              <span class="jc-title">RNA Velocity of Single Cells</span>
+              <a class="text-link" href="/pdf/Journal_Club_RNA_Velocity_of_Single_Cells_Min_Dai_181220.pdf" target="_blank" rel="noopener">Slides</a>
+            </li>
+          </ul>
+        </details>
       </div>
+    </section>
 
+    <!-- ── Honors, Academic Service & Technical Expertise ───────────────── -->
+    <section id="recognition" class="section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <h2 class="section-title">Honors &amp; Service</h2>
+            <p class="section-subtitle">
+              Institutional awards, peer-review service, and technical foundations.
+            </p>
+          </div>
+        </div>
 
+        <div class="recognition-grid" data-reveal>
+          <div class="panel-card">
+            <h3 class="panel-title">Honors &amp; Awards</h3>
+            <ul class="award-list">
+              <li class="award-item">
+                <span class="award-date">Dec 2025</span>
+                <div>
+                  <div class="award-name">Excellence Award in Collaboration / Support of Science</div>
+                  <div class="award-org">Broad Institute of MIT and Harvard, USA</div>
+                </div>
+              </li>
+              <li class="award-item">
+                <span class="award-date">Jul 2022</span>
+                <div>
+                  <div class="award-name">Di Ao Scholarship (Grade 1)</div>
+                  <div class="award-org">Chinese Academy of Sciences, China</div>
+                </div>
+              </li>
+              <li class="award-item">
+                <span class="award-date">Nov 2020</span>
+                <div>
+                  <div class="award-name">National Scholarship for Ph.D. Students</div>
+                  <div class="award-org">Ministry of Education of the People&rsquo;s Republic of China</div>
+                </div>
+              </li>
+            </ul>
+          </div>
 
-  </div>
-</div>
+          <div class="panel-card">
+            <h3 class="panel-title">Peer Review Service</h3>
+            <p class="review-summary">Invited peer reviewer for international journals:</p>
+            <ul class="review-journals">
+              <li>Nature Cell Biology</li>
+              <li>Nature Communications</li>
+              <li>Briefings in Bioinformatics</li>
+              <li>Bioinformatics</li>
+              <li>DATABASE</li>
+              <li>Genome Medicine</li>
+              <li>Communications Biology</li>
+            </ul>
+          </div>
+        </div>
 
+        <div class="skills-band" data-reveal>
+          <h3 class="group-heading">Technical Expertise</h3>
+          <dl class="skills-dl">
+            <div>
+              <dt>Languages &amp; Systems</dt>
+              <dd>Python, Rust, R, Shell, Java, JavaScript, Snakemake</dd>
+            </div>
+            <div>
+              <dt>Genomics &amp; Spatial Modalities</dt>
+              <dd>scRNA-seq, scATAC-seq, Single-Cell Multi-Omics, Spatial Transcriptomics (MERFISH, Slide-seq, Xenium), RNA-seq, ChIP-seq, Ribo-seq</dd>
+            </div>
+            <div>
+              <dt>Computational &amp; ML Methods</dt>
+              <dd>Representation Learning, Optimal Transport, Spatial Ligand-Receptor Inference, Matrix Decomposition, Gene Regulatory Networks, Enhancer-AAV Selection</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Contact & Beyond Research ────────────────────────────────────── -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-grid" data-reveal>
+          <div class="contact-col">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-email">
+              <a href="mailto:dai@broadinstitute.org">dai@broadinstitute.org</a>
+            </p>
+            <div class="contact-links">
+              <a class="text-link" href="https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="text-link" href="https://github.com/genecell" target="_blank" rel="noopener">GitHub</a>
+              <a class="text-link" href="https://orcid.org/0000-0001-7584-5014" target="_blank" rel="noopener">ORCID</a>
+              <a class="text-link" href="https://www.linkedin.com/in/min-dai-40b198bb/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="contact-col contact-col--beyond">
+            <h2 class="section-title">Beyond Research</h2>
+            <p class="beyond-text">
+              Outside computational neurobiology, I enjoy Western and Chinese philosophy, literary translation, photography, classical music, and wrestling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2021&ndash;2026 Min Dai &middot; Broad Institute of MIT and Harvard</span>
+      <a class="back-to-top" href="#top">&uarr; Back to top</a>
     </div>
-  </section>
+  </footer>
 
-
-
-
-
-
-
-
-
-
-
-
-
-<section id="publications" class="home-section">
-    <div class="container">
-      
-
-<div class="row">
-  <div class="col-xs-12 col-md-4 section-heading">
-    <h1>Publications</h1>
-    <p>For a complete list, see <a href="https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works" target="_blank">Google Scholar &rarr;</a></p>
-  </div>
-  <div class="col-xs-12 col-md-8">
-        
-    <ul class="fa-ul">
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        PIASO: Precise Integrative Analysis of Single-cell Omics (in preparation)
-    </div>
-    <div>
-        A Python toolkit for single-cell omics data analysis, including modules for normalization (INFOG), dimensionality reduction (GDR), marker gene identification (COSG), differential expression (Emergene), ligand-receptor analysis (SCALAR), spatial ligand-receptor interaction (LARIS), and marker database (PIASOmarkerDB).
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://piaso.org" target="_blank">
-  piaso.org
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/genecell/PIASO" target="_blank">
-  GitHub
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://pypi.org/project/piaso-tools/" target="_blank">
-  PyPI
-</a>
-</p>
-</li>
-
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        Pyramidal neurons proportionately alter cortical interneuron subtypes
-    </div>
-    <div >
-        Sherry Jingjing Wu#, <b>Min Dai</b>#, Shang-Po Yang, Cai McCann, Yanjie Qiu, Vipin Kumar, Giovanni J. Marrero, Jeremiah Tsyporin, Shuhan Huang, David Shin, Jeffrey A. Stogsdill, Daniela J. Di Bella, Qing Xu, Bin Chen, Samouil L. Farhi, Evan Z. Macosko, Fei Chen, and Gord Fishell 
-      <i><b>Nature</b></i>, 2026
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://www.nature.com/articles/s41586-025-09996-8" target="_blank">
-  Link
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://www.biorxiv.org/content/10.1101/2024.07.20.604399" target="_blank">
-  Preprint
-</a>
-</p>
-</li>
-
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        LARIS enables accurate and efficient ligand and receptor interaction analysis in spatial transcriptomics
-    </div>
-    <div >
-        <b>Min Dai</b>#, Tivadar Török#, Dawei Sun#, Vallari Shende, Grace Wang, Yuesang Lin, Sherry Jingjing Wu, Alyssa Rukshin, Gord Fishell*, Fei Chen*
-      <i><b>bioRxiv</b></i>, 2025
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://www.biorxiv.org/content/10.1101/2025.11.26.690796v1" target="_blank">
-  Link
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/genecell/LARIS" target="_blank">
-  GitHub
-</a>
-</p>
-</li>
-
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        An enhancer-AAV toolbox to target and manipulate distinct interneuron subtypes
-    </div>
-    <div >
-        Elisabetta Furlanis#, <b>Min Dai</b>#, Brenda Leyva Garcia#, Thien Tran, Josselyn Vergara, Ana Pereira, Bram L. Gorissen, Sara Wills, Anna Vlachos, Ariel Hairston, Deepanjali Dwivedi, Sarah Du, Justin McMahon, Shuhan Huang, Annunziato Morabito, Arenski Vazquez, Soyoun Kim, Anthony T. Lee, Edward F. Chang, Taha Razzaq, Ahmed Qazi, Geoffrey Vargish, Xiaoqing Yuan, Adam Caccavano, Steven Hunt, Ramesh Chittajallu, Nadiya McLean, Lauren Hewitt, Emily Paranzino, Haley Rice, Alex C. Cummins, Anya Plotnikova, Arya Mohanty, Anne Claire Tangen, Jung Hoon Shin, Reza Azadi, Mark A.G. Eldridge, Veronica A. Alvarez, Bruno B. Averbeck, Mansour Alyahyay, Tania Reyes Vallejo, Mohammed Soheib, Lucas G. Vattino, Cathryn P. MacGregor, Carolina Piletti Chatain, Emmie Banks, Viktor Janos Olah, Shovan Naskar, Sophie Hill, Sophie Liebergall, Rohan Badiani, Lili Hyde, Erin Hanley, Qing Xu, Kathryn C. Allaway, Ethan M. Goldberg, Matthew J.M. Rowan, Tomasz J. Nowakowski, Soohyun Lee, Emilia Bhatt Favuzzi, Pascal S. Kaeser, Liam Sjulson, Renata Batista-Brito, Anne E. Takesian, Leena A. Ibrahim, Asim Iqbal, Kenneth A. Pelkey, Chris J. McBain, Jordane Dimidschstein*, Gord Fishell*, Yating Wang*
-      <i><b>Neuron</b></i>, 2025
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://doi.org/10.1016/j.neuron.2025.04.011" target="_blank">
-  Link
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://www.biorxiv.org/content/10.1101/2024.07.17.603924v1" target="_blank">
-  Preprint
-</a>
-</p>
-</li>
-
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        Emergene: Individual cell-based differential transcriptomic analysis across conditions
-    </div>
-     <p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://github.com/genecell/Emergene" target="_blank">
-    GitHub
-  </a>
-  </p>
-</li>
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        DRED: A Comprehensive Database of Genes Related to Repeat Expansion Diseases
-    </div>
-    <div >
-        Qingqing Shi#, <b>Min Dai</b>#, Yingke Ma, Jun Liu, Xiuying Liu, Xiu-Jie Wang
-      <i><b>Genomics, Proteomics & Bioinformatics</b></i>, 2024
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://academic.oup.com/gpb/advance-article/doi/10.1093/gpbjnl/qzae068/7796546" target="_blank">
-  Link
-</a>
-</p>
-</li>
-      
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        Strategies for arterial graft optimization at the single-cell level
-    </div>
-    <div >
-        Zhan Hu#, <b>Min Dai</b>#, Yuan Chang#, Xiumeng Hua, Ningning Zhang, Xiao Chen, Yixuan Sheng, Zhenyu Xu, Hang Zhang, Yu Zhang, Hao Cui, Hao Jia, Xiu-Jie Wang*, Jiangping Song* <i><b>Nature Cardiovascular Research</b></i>, 2024
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://www.nature.com/articles/s44161-024-00464-6" target="_blank">
-  Link
-</a>
-</p>
-</li>
-      
-      
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-        Accurate and fast cell marker gene identification with COSG
-    </div>
-    <div >
-        <b>Min Dai</b>, Xiaobing Pei*, Xiu-Jie Wang* <i><b>Briefings in Bioinformatics</b></i>, 2022
-    </div>
-  <p>
-<a class="btn btn-primary btn-outline btn-xs" href="https://academic.oup.com/bib/advance-article-abstract/doi/10.1093/bib/bbab579/6511197?redirectedFrom=fulltext" target="_blank">
-  Link
-</a> <a class="btn btn-primary btn-outline btn-xs" href="https://www.biorxiv.org/content/10.1101/2021.06.15.448484v1" target="_blank">
-  Preprint
-</a>
-</p>
-</li>
-
-
-
-
-
-
-    </ul>
-  </div>
-</div>
-
-    </div>
-  </section>
-
-
-
-
-  <section id="talks" class="home-section">
-    <div class="container">
-
-
-<div class="row">
-  <div class="col-xs-12 col-md-4 section-heading">
-    <h1>Talks</h1>
-  </div>
-  <div class="col-xs-12 col-md-8">
-
-    <ul class="fa-ul">
-
-            <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Fast interpolation-based t-SNE for data visualization
-    </div>
-    <div >
-        Journal Club, 20 May, 2021, IGDB, CAS, Beijing, China
-    </div>
-</li>
-
-<p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://genecell.github.io/pdf/Journal_Club_Fast_interpolation-based_t-SNE_for_data_visualization_210520.pdf" target="_blank">
-  Slides
-</a>
-</p>
-
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Fasting Reduces Inflammation
-    </div>
-    <div >
-        Journal Club, 7 Mar, 2021, IGDB, CAS, Beijing, China
-    </div>
-</li>
-
-<p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://genecell.github.io/pdf/JournalClub_Fasting_reduces_inflammation_210307.pdf" target="_blank">
-  Slides
-</a>
-</p>
-
-
-
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Cell type-specific genetic regulation of gene expression across human tissues
-    </div>
-    <div >
-        Journal Club, 7 Dec, 2020, IGDB, CAS, Beijing, China
-    </div>
-</li>
-
-<p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://genecell.github.io/pdf/JournalClub_Min_Dai_201207_gtex_cell_type_deconvolution.pdf" target="_blank">
-  Slides
-</a>
-</p>
-
-
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Changes in regeneration-responsive enhancers shape regenerative capacities in vertebrates
-    </div>
-    <div >
-        Journal Club, 9 Sep, 2020, IGDB, CAS, Beijing, China
-    </div>
-</li>
-
-<p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://genecell.github.io/pdf/JournalClub_200909_regeneration_killifish.pdf" target="_blank">
-  Slides
-</a>
-</p>
-
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Batch Correction of Single-cell Transcriptomics via SCANE
-    </div>
-    <div >
-        International Student Workshop, 14 Nov, 2019, NAIST, Nara, Japan
-    </div>
-</li>
-
-<p></p>
-
-
-
-      <li itemscope itemtype="http://schema.org/CreativeWork">
-  <i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-   <div class="paper-title">
-       Visualizing Data using t-SNE
-    </div>
-    <div >
-        Journal Club, 22 Aug, 2019, IGDB, CAS, Beijing, China
-    </div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  The Pluripotent to Totipotent State Transition in Mouse Embryonic Stem Cells
-</div>
-<div >
-  Journal Club, 20 June, 2019, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  Adjusting Batch Effects in RNA Sequencing Data
-</div>
-<div >
-  Journal Club, 28 Feb, 2019, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  RNA Velocity of Single Cells
-</div>
-<div >
-  Journal Club, 20 Dec, 2018, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-
-<p>
-  <a class="btn btn-primary btn-outline btn-xs" href="https://genecell.github.io/pdf/Journal_Club_RNA_Velocity_of_Single_Cells_Min_Dai_181220.pdf" target="_blank">
-  Slides
-</a></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  Challenges and Opportunities in Single Cell Sequencing
-</div>
-<div >
-  Journal Club, 20 Dec, 2018, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  Cellular Automata, from Simple Rules to Great Complexity
-</div>
-<div >
-  Future Science Salon, 29 June, 2018, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  Cellular Automaton
-</div>
-<div >
-  Journal Club, 15 Mar, 2018, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  TGF-β Signaling through Cell Membrane to the Nucleus
-</div>
-<div >
-  Journal Club, 30 Nov, 2017, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-<p></p>
-
-<li itemscope itemtype="http://schema.org/CreativeWork">
-<i class="fa-li fa fa-comment-o pub-icon" aria-hidden="true"></i>
-<div class="paper-title">
-  Erasure of Genomic Imprints in Human Primordial Germ Cells
-</div>
-<div >
-  Journal Club, 7 Sep, 2017, IGDB, CAS, Beijing, China
-</div>
-</li>
-
-
-
-
-
-
-
-    </ul>
-  </div>
-</div>
-
-    </div>
-</section>
-
-
-
-
-
-
-
-
-
-
-
-
-<section id="Skills" class="home-section">
-    <div class="container">
-
-
-<div class="row">
-  <div class="col-xs-14 col-md-4 section-heading">
-    <h1>Skills</h1>
-  </div>
-
-  <div class="col-xs-12 col-md-8">
-
-      <li>Programming Languages:</li>
-      <p>Python, R, Java, Shell, C#, JavaScript</p>
-      <li>Sequencing Data Analysis:</li>
-      <p>scRNA-seq, scATAC-seq, spatial transcriptomics, Snakemake, RNA-seq, ChIP-seq, Ribo-seq</p>
-      <li>Machine Learning &amp; Deep Learning:</li>
-      <p>Matrix Decomposition, Network Representation Learning, Dimensionality Reduction, Data Visualization</p>
-
-</div>
-
-
-
-</div>
-
-    </div>
-</section>
-
-
-
-
-
-<section id="Interests" class="home-section">
-    <div class="container">
-
-
-<div class="row">
-  <div class="col-xs-14 col-md-4 section-heading">
-    <h1>Interests</h1>
-  </div>
-
-  <div class="col-xs-12 col-md-8">
-
-      <li>Western Philosophy</li>
-      <li>Chinese Philosophy</li>
-      <li>Translation</li>
-      <li>Wrestling</li>
-      <li>Classical Music</li>
-
-
-<!--
-              <li>The Third Prize Scholarship, Zhejiang University (2014-2015)</li>
-              <li>The Third Prize Scholarship, Zhejiang University (2013-2014)</li>
-              <li>The First Prize in Zhejiang High School Mathematical Contest (2011)</li>
-              <li>The Third Prize in China High School Biology Contest (2011)</li> -->
-
-</div>
-
-
-
-</div>
-
-    </div>
-</section>
-
-
-
-
-
-
-
-<section id="contact" class="home-section">
-  <div class="container">
-
-<div class="row">
-  <div class="col-xs-12 col-md-4 section-heading">
-    <h1>Contact</h1>
-<!--     <p>Drop me a line</p>
- -->  </div>
-  <div class="col-xs-12 col-md-8">
-
-
-    <ul class="fa-ul">
-
-
-      <li>
-        <i class="fa-li fa fa-envelope fa-2x" aria-hidden="true"></i>
-        <span><a href="mailto:dai@broadinstitute.org">dai@broadinstitute.org</a></span>
-      </li>
-
-
-    </ul>
-
-  </div>
-</div>
-
-    </div>
-  </section>
-
-
-
-
-
-
-
-<footer class="site-footer">
-  <div class="container">
-
-    <a href="https://info.flagcounter.com/OTQ9"><img src="https://s05.flagcounter.com/count2/OTQ9/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_30/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0", style="display: block;margin-left: auto;margin-right: auto;width: 50%;"></a>
-    <p> Since Jan. 6th, 2021</p>
-
-    <br/>
-
-    <p class="powered-by">
-
-      &copy; 2021-2026 Min Dai &middot;
-
-     <!--  Theme borrowed from <a href="https://linjianma.github.io" target="_blank"> Linjian Ma</a>. -->
-      Powered by the <a href="https://github.com/gcushen/hugo-academic" target="_blank">Academic
-      theme</a> for <a href="http://gohugo.io" target="_blank">Hugo</a>.
-
-      <span class="pull-right" aria-hidden="true">
-        <a href="#" id="back_to_top">
-          <span class="button_icon">
-            <i class="fa fa-chevron-up fa-2x"></i>
-          </span>
-        </a>
-      </span>
-
-    </p>
-  </div>
-</footer>
-
-    <script src="//cdnjs.cloudflare.com/ajax/libs/gsap/1.18.4/TweenMax.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/gsap/latest/plugins/ScrollToPlugin.min.js"></script>
-    <script src="/js/jquery-1.12.3.min.js"></script>
-    <script src="/js/bootstrap.min.js"></script>
-    <script src="/js/isotope.pkgd.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery.imagesloaded/4.1.1/imagesloaded.pkgd.min.js"></script>
-    <script src="/js/hugo-academic.js"></script>
-
-
-
-    <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-        ga('create', 'UA-90792639-1', 'auto');
-        ga('send', 'pageview');
-
-
-        var links = document.querySelectorAll('a');
-        Array.prototype.map.call(links, function(item) {
-            if (item.host != document.location.host) {
-                item.addEventListener('click', function() {
-                    var action = item.getAttribute('data-action') || 'follow';
-                    ga('send', 'event', 'outbound', action, item.href);
-                });
-            }
-        });
-    </script>
-
-
-
-
-
-      <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/highlight.min.js"></script>
-
-
-      <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/languages/python.min.js"></script>
-
-      <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/languages/shell.min.js"></script>
-
-      <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.9.0/languages/bash.min.js"></script>
-
-
-
-
-      <script>hljs.initHighlightingOnLoad();</script>
-
-       
-      <script src="https://kit.fontawesome.com/ed18c7ec3a.js" crossorigin="anonymous"></script>
-      
-
-
-    <script type="text/x-mathjax-config">
-        MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });
-    </script>
-    <script async src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_CHTML"></script>
-
-
-  </body>
+  <script src="/js/site.js" defer></script>
+</body>
 </html>
