@@ -1,0 +1,84 @@
+# Min Dai, Ph.D.
+
+> Senior Computational Scientist in Prof. Gordon Fishell's lab at the Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, and Department of Neurobiology, Harvard Medical School. Develops computational methods and tools for single-cell and spatial omics (PIASO, COSG, LARIS) to unravel the molecular mechanisms regulating cortical interneuron development and diversity.
+
+## Identity & Disambiguation
+
+- Full Name: Min Dai, Ph.D.
+- ORCID: https://orcid.org/0000-0001-7584-5014
+- Canonical Website: https://genecell.github.io/
+- Email: dai@broadinstitute.org
+- Google Scholar: https://scholar.google.com/citations?hl=en&user=HtlDMqUAAAAJ&view_op=list_works
+- GitHub: https://github.com/genecell
+- LinkedIn: https://www.linkedin.com/in/min-dai-40b198bb/
+- ResearchGate: https://www.researchgate.net/profile/Min_Dai22
+- X / Twitter: https://twitter.com/artofbiology
+- Bluesky: https://bsky.app/profile/artofbiology.bsky.social
+- Medium: https://medium.com/@daimin0514
+
+## Appointments & Education
+
+- 2024-present: Senior Computational Scientist, Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard (Prof. Gordon Fishell's lab)
+- 2022-2024: Postdoctoral Research Fellow, Harvard Medical School & Broad Institute of MIT and Harvard (Prof. Gordon Fishell's lab)
+- 2016-2022: Ph.D. in Bioinformatics, Institute of Genetics and Developmental Biology, Chinese Academy of Sciences (Prof. Xiu-Jie Wang's lab)
+- 2012-2016: B.S. in Bioinformatics, College of Life Sciences, Zhejiang University
+
+## Research Areas
+
+- Extrinsic and spatial signaling in cortical interneuron development and diversity (single-cell multi-omics, gene regulatory network analysis, spatial transcriptomics)
+- Scalable algorithms for single-cell and spatial omics (marker discovery, spatial ligand-receptor inference, cross-condition cell-state analysis, representation learning)
+- Cell-type-specific enhancer discovery and enhancer-AAV tools for targeting distinct neuronal subtypes
+
+## First & Co-First Author Publications (# co-first, * corresponding)
+
+- Wu SJ#, Dai M#, et al. (2026). Pyramidal neurons proportionately alter the identity and survival of specific cortical interneuron subtypes. Nature, 651, 421-428. https://doi.org/10.1038/s41586-025-09996-8
+- Finn TS#, Tsyporin J#, Dai M#, et al., Fishell G*, Chen B* (2026). Cognitive function depends upon Satb2 gene dosage in cortical projection neurons. bioRxiv, 2026.06.13.731750. https://doi.org/10.64898/2026.06.13.731750
+- Dai M#, Torok T#, Sun D#, et al., Fishell G*, Chen F* (2025). LARIS enables accurate and efficient ligand and receptor interaction analysis in spatial transcriptomics. bioRxiv, 2025.11.26.690796. https://doi.org/10.1101/2025.11.26.690796
+- Furlanis E#, Dai M#, Leyva Garcia B#, et al., Dimidschstein J*, Fishell G*, Wang Y* (2025). An enhancer-AAV toolbox to target and manipulate distinct interneuron subtypes. Neuron, 113(10), 1525-1547.e15. https://doi.org/10.1016/j.neuron.2025.05.002
+- Hu Z#, Dai M#, Chang Y#, et al., Wang XJ*, Song J* (2024). Strategies for arterial graft optimization at the single-cell level. Nature Cardiovascular Research, 3, 541-557. https://doi.org/10.1038/s44161-024-00464-6
+- Shi Q#, Dai M#, Ma Y, Liu J, Liu X, Wang XJ (2024). DRED: A Comprehensive Database of Genes Related to Repeat Expansion Diseases. Genomics, Proteomics & Bioinformatics, 22(5), qzae068. https://doi.org/10.1093/gpbjnl/qzae068 (Database: http://omicslab.genetics.ac.cn/dred/)
+- Dai M, Pei X*, Wang XJ* (2022). Accurate and fast cell marker gene identification with COSG. Briefings in Bioinformatics, 23(2), bbab579. https://doi.org/10.1093/bib/bbab579
+
+## Collaborative Publications & Preprints
+
+- Jones MG#, Sun D#, ..., Dai M, ..., Chen F*, Weissman JS*, Yosef N*, Yang D* (2026). Spatiotemporal lineage tracing reveals the dynamic spatial architecture of tumor growth and metastasis. Nature Genetics, 58, 2398-2410. https://doi.org/10.1038/s41588-026-02739-z
+- Shuster SA, ..., Dai M, ..., Fishell G, Renthal W, Greenberg ME, Ginty DD (2026). The functional diversification of somatosensory neuron repertoires across Mammalia. bioRxiv, 2026.09.19.752904. https://doi.org/10.64898/2026.09.19.752904
+- Shi L, Dai M, Zhang Y, Wu S, Wang M, Wang XJ (2026). CellClick: an interactive platform for adjustable and accurate cell type annotation in single-cell and spatial omics data. bioRxiv, 2026.06.01.727775. https://doi.org/10.64898/2026.06.01.727775
+- Hill SF, ..., Dai M, ..., Fishell G, Wang Y, Goldberg EM (2026). Developmental dysregulation of chandelier cell excitability in a mouse model of Dravet Syndrome. bioRxiv, 2026.02.02.702918. https://doi.org/10.64898/2026.02.02.702918
+- Zhang Y#, ..., Dai M, ..., Pan X (2026). Dynamic heterogeneity towards drug resistance in AML cells is primarily driven by epigenomic mechanism unveiled by multi-omics analysis. Journal of Advanced Research, 80, 487-501. https://doi.org/10.1016/j.jare.2025.05.038
+- Caccavano AP*, ..., Dai M, ..., Pelkey KA*, McBain CJ* (2025). Divergent opioid-mediated suppression of inhibition between hippocampus and neocortex across species and development. Neuron, 113(11), 1805-1822.e7. https://doi.org/10.1016/j.neuron.2025.03.005
+- Kim JH, ..., Dai M, ..., McBain CJ*, Pelkey KA* (2025). Discrete interneuron subsets participate in GluN1/GluN3A excitatory glycine receptor (eGlyR)-mediated regulation of hippocampal network activity throughout development and evolution. bioRxiv, 2025.09.24.678342. https://doi.org/10.1101/2025.09.24.678342
+- Vargish GA, ..., Dai M, ..., Pelkey KA, McBain CJ (2025). A novel and evolutionarily conserved inhibitory circuit selectively regulates dentate gyrus mossy cell function. bioRxiv, 2025.07.09.663808. https://doi.org/10.1101/2025.07.09.663808
+- Yuan S#, ..., Dai M, ..., Chen ZJ*, Liu J*, Wu K* (2024). Allelic reprogramming of chromatin states in human early embryos. National Science Review, 11(3), nwad328. https://doi.org/10.1093/nsr/nwad328
+- Luo X, Dai M, Wang M, Wang XJ, Guo W (2023). Functional heterogeneity of Wnt-responsive and Hedgehog-responsive neural stem cells in the murine adult hippocampus. Developmental Cell, 58(22), 2545-2562.e6. https://doi.org/10.1016/j.devcel.2023.07.021
+- He ZQ#, ..., Dai M, ..., Zhou Q*, Li W* (2022). Pharmacological Perturbation of Mechanical Contractility Enables Robust Transdifferentiation of Human Fibroblasts into Neurons. Advanced Science, 9(14), e2104682. https://doi.org/10.1002/advs.202104682
+- Feng C, Dai M, Liu Y, Chen M* (2021). Sequence repetitiveness quantification and de novo repeat detection by weighted k-mer coverage. Briefings in Bioinformatics, 22(2), bbaa086. https://doi.org/10.1093/bib/bbaa086
+
+## Software & Open-Source
+
+- [PIASO](https://piaso.org): Precise Integrative Analysis of Single-cell Omics (Python + Rust; INFOG, GDR, COSG, LARIS, Emergene, SCALAR, PIASOmarkerDB). GitHub: https://github.com/genecell/PIASO | PyPI: https://pypi.org/project/piaso-tools/
+- [COSG](https://github.com/genecell/COSG) / [COSGR](https://github.com/genecell/COSGR): Cosine similarity-based cell marker gene identification (Python & R). PyPI: https://pypi.org/project/cosg/
+- [LARIS](https://github.com/genecell/LARIS): Spatial transcriptomics ligand-receptor interaction analysis (Python + Rust). Docs: https://genecell.github.io/LARIS/ | PyPI: https://pypi.org/project/laris/
+- [Emergene](https://github.com/genecell/Emergene): Individual cell-based differential transcriptomic analysis across conditions (Python).
+- [Cytome](https://github.com/genecell/cytome): Single-file SQLite-backed container format for single-cell multi-omics and spatial datasets (Python & R).
+- [henhao.ai](https://henhao.ai/): Platform to discover, rate, and discuss 360,000+ bioRxiv and medRxiv biology preprints with structured full-text digests, RSS feeds, and an open API.
+- [preprint-fulltext](https://github.com/genecell/preprint-fulltext): Structured full-text retrieval for bioRxiv, medRxiv, and arXiv preprints via CLI, Python library, and MCP.
+- [stato](https://github.com/genecell/stato): Capturing, validating, and transferring AI coding agent expertise. Website: https://stato.hiniki.com
+- [PlanDrop](https://github.com/genecell/PlanDrop): Chrome extension bridging browser AI workflows with remote coding servers over SSH/SCP. Website: https://plandrop.ai
+
+## Selected Talks & Poster Presentations
+
+- Oral, Nov 2026: PIASO enables atlas-scale mapping of cellular heterogeneity and cell-type-specific enhancers. Brain Biology Program Meeting, Broad Institute of MIT and Harvard, Cambridge, MA.
+- Oral, Sep 2025: Pyramidal Neurons Proportionately Alter the Identity and Survival of Specific Cortical Interneuron Subtypes. CSH-Asia Conference on Francis Crick Symposium in Neuroscience, Suzhou, China.
+- Oral, Apr 2024: PIASO: a single-cell omics toolkit for the selection of cell type-specific enhancers. Friday Seminar Series (Pizza Talks), Harvard Medical School, Boston, MA.
+- Oral, Nov 2023: PIASO: an efficient toolkit using single-cell omics for cell type-specific enhancer identification. Stanley Center Program Meeting, Broad Institute of MIT and Harvard, Cambridge, MA.
+- Oral, Nov 2019: Batch Correction of Single-cell Transcriptomics via SCANE. NAIST Bio International Student Workshop, Nara, Japan.
+- Oral, Jun 2018: Cellular Automata, from Simple Rules to Great Complexity. Future Science Salon, IGDB, CAS, Beijing, China.
+- Posters: BRAIN Initiative Conference (2026, Rockville, MD); 52nd Annual Meeting of the Society for Neuroscience (2024, Chicago, IL); 10th Annual BRAIN Initiative Conference (2024, Rockville, MD); CSHL Systems Biology: Global Regulation of Gene Expression (2024, Cold Spring Harbor, NY); ISSCR Annual Meeting (2018, Melbourne, Australia); CSH-Asia Chromatin, Epigenetics & Transcription (2018, Suzhou, China).
+
+## Honors & Peer Review Service
+
+- Dec 2025: Excellence Award in Collaboration / Support of Science, Broad Institute of MIT and Harvard
+- Jul 2022: Di Ao Scholarship (Grade 1), Chinese Academy of Sciences
+- Nov 2020: National Scholarship for Ph.D. Students, Ministry of Education of China
+- Invited peer reviewer for: Nature Cell Biology, Nature Communications, Briefings in Bioinformatics, Bioinformatics, DATABASE, Genome Medicine, Communications Biology
