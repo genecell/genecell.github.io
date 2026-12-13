@@ -503,11 +503,23 @@ summary:focus-visible {
 }
 
 .pillar-refs {
-  font-size: 0.78rem;
-  color: var(--ink-muted);
+  font-size: 0.79rem;
+  line-height: 1.65;
+  color: var(--ink-subtle);
   padding-top: 14px;
   margin-top: 4px;
   border-top: 1px solid rgba(0, 0, 0, 0.07);
+}
+
+.pillar-refs a {
+  color: var(--link);
+  font-weight: 500;
+}
+
+.pillar-refs a:hover {
+  color: var(--link-hover);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 /* ── Publications (iOS Segmented Control + MUJI Hairline Rows) ───────────── */

@@ -25,8 +25,8 @@
 
 ## Research Areas
 
-- Extrinsic and spatial signaling in cortical interneuron development and diversity (single-cell multi-omics, gene regulatory network analysis, spatial transcriptomics)
-- Scalable algorithms for single-cell and spatial omics (marker discovery, spatial ligand-receptor inference, cross-condition cell-state analysis, representation learning)
+- Intrinsic and extrinsic regulation of cortical interneuron development, diversity, and circuit assembly (single-cell multi-omics, gene regulatory network analysis, spatial transcriptomics)
+- Scalable algorithms and open-source software for single-cell and spatial omics analysis (marker gene identification, spatial cell-cell communication, cross-condition differential analysis, multi-modal representation learning)
 - Cell-type-specific enhancer discovery and enhancer-AAV tools for targeting distinct neuronal subtypes
 
 ## First & Co-First Author Publications (# co-first, * corresponding)
